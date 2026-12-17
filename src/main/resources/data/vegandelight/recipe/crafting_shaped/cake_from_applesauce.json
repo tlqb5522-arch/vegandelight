@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "vegandelight:applesauce",
+    "B": "minecraft:sugar",
+    "C": "#c:crops/wheat",
+    "M": "vegandelight:soymilk_bucket"
+  },
+  "pattern": [
+    "MMM",
+    "BAB",
+    "CCC"
+  ],
+  "result": {
+    "id": "minecraft:cake"
+  }
+}

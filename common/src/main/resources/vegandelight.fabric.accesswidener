@@ -1,6 +1,0 @@
-accessWidener v2 named
-
-# IMPORTANT:
-# when adding to this, make sure to also check if access transformers are required for neoforge too
-
-accessible field net/minecraft/world/item/crafting/RecipeManager registries Lnet/minecraft/core/HolderLookup$Provider;

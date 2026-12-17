@@ -1,0 +1,12 @@
+{
+  "gives": {
+    "id": "minecraft:emerald"
+  },
+  "max_uses": 12,
+  "reputation_discount": 0.1,
+  "wants": {
+    "count": 12,
+    "id": "vegandelight:leather_substitute"
+  },
+  "xp": 15
+}
