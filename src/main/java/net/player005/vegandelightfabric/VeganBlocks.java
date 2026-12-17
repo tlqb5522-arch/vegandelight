@@ -34,7 +34,7 @@ public final class VeganBlocks {
             props -> new FlowerPotBlock(WILD_SOYBEAN, props), BlockBehaviour.Properties.ofFullCopy(Blocks.POTTED_ALLIUM), false);
 
     public static final Block SOYBEAN_BAG = register("soybean_bag",
-            Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL), true);
+            Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.white()), true);
 
     private static Block register(String name, Function<BlockBehaviour.Properties, Block> factory, BlockBehaviour.Properties properties, boolean item) {
         ResourceKey<Block> key = ResourceKey.create(Registries.BLOCK, VeganDelightMod.id(name));
