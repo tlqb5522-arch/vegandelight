@@ -31,7 +31,7 @@ dependencies {
     implementation "net.fabricmc:fabric-loader:${project.loader_version}"
     implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
 
-    // Farmer's Delight Refabricated: đặt jar 26.3 vào libs
+    // Farmer's Delight Refabricated: đặt jar 26.4 vào libs
     implementation files("libs/FarmersDelight-${project.fdrf_version}.jar")
 }
 
